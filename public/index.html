@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Parcial BD</title>
+</head>
+<body>
+
+  <h1>Parcial Bases de Datos</h1>
+
+  <h2>Registrar Profesor</h2>
+  <form id="formteacher">
+    <input type="text" id="name" placeholder="Nombre" required>
+    <input type="int" id="id_card" placeholder="Cedula" required>
+    <input type="email" id="email" placeholder="Correo" required>
+    <input type="text" id="status" placeholder="Estado" required>
+    <button type="submit">Crear Profesor</button>
+  </form>
+
+  <hr>
+
+
+  <h2>Registrar Tesis</h2>
+  <form id="formthesis">
+    <input type="text" id="title" placeholder="Título" required>
+    <input type="number" id="tutor" placeholder="ID Tutor" required>
+    <input type="text" id="authors" placeholder="IDs autores (1,2,3)">
+    <button type="submit">Crear Tesis</button>
+  </form>
+
+  <hr>
+
+
+  <h2>Consultar Estado de Tesis</h2>
+  <input type="number" id="thesisId" placeholder="IDTesis">
+  <button onclick="consultarEstado()">Consultar</button>
+
+  <ul id="resultado"></ul>
+
+  <script src="js/sql.js"></script>
+</body>
+</html>
